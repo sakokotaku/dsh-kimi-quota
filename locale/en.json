@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Kimi Code quota",
+    "description": "Shows the DeepSeek balance and the Kimi Code 5-hour and weekly limits (with reset countdowns) in the composer status row."
+  },
+  "quota": {
+    "fiveHour": "5h",
+    "week": "wk",
+    "fiveHourName": "5-hour limit",
+    "weekName": "Weekly limit",
+    "used": "{name}: {percent} used",
+    "detail": "{used}, {resetsIn}",
+    "resetsIn": "resets in {duration}",
+    "day": "{n}d",
+    "hour": "{n}h",
+    "minute": "{n}m",
+    "unitSep": " ",
+    "deepseekName": "DeepSeek balance",
+    "deepseekBonus": ", bonus {amount}",
+    "deepseekSignedOut": "DeepSeek signed out",
+    "deepseekFailed": "DeepSeek balance unavailable"
+  }
+}

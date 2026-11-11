@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Kimi Code 额度",
+    "description": "在输入框状态行显示 DeepSeek 余额，以及 Kimi Code 的 5 小时限额与每周限额（含重置倒计时）。"
+  },
+  "quota": {
+    "fiveHour": "5h",
+    "week": "周",
+    "fiveHourName": "5 小时限额",
+    "weekName": "每周限额",
+    "used": "{name}已用 {percent}",
+    "detail": "{used}，{resetsIn}",
+    "resetsIn": "{duration}后重置",
+    "day": "{n}天",
+    "hour": "{n}小时",
+    "minute": "{n}分",
+    "unitSep": "",
+    "deepseekName": "DeepSeek 余额",
+    "deepseekBonus": "，赠金 {amount}",
+    "deepseekSignedOut": "DeepSeek 未登录",
+    "deepseekFailed": "DeepSeek 余额读取失败"
+  }
+}

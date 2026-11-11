@@ -1,0 +1,19 @@
+# @local/kimi-quota bundle patch.
+#
+# Inserts the Host row for this bundle. The Client half (./client.js) renders the
+# 5-hour / weekly Kimi Code quota readout into conversation.composer.dock; the Host
+# half (./index.js) serves it from GET /kimi-quota/status using the existing
+# KIMI_CODING_API_KEY credential (env var, then ~/.dsh/.credentials.yaml).
+#
+# `config` is validated by apply(ctx, config) in index.js by hand:
+#   apiKeyEnv   credential name to resolve (default KIMI_CODING_API_KEY)
+#   baseUrl     Kimi Code API base (default https://api.kimi.com/coding/v1)
+#   cacheTtlMs  server-side cache window (default 30000)
+#   timeoutMs   upstream request timeout (default 8000)
+- insert:
+    - id: kimi-quota
+      name: '@local/kimi-quota'
+      config:
+        apiKeyEnv: KIMI_CODING_API_KEY
+        cacheTtlMs: 30000
+        timeoutMs: 8000

@@ -1,5 +1,7 @@
 # @local/kimi-quota — DeepSeek 余额 + Kimi Code 额度
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 DeepSeek Harness Web GUI 插件：在输入框下方的状态行（`83 tok/s`、`缓存命中 99%`、`49%` 那一行）
 左侧显示两个胶囊，字体、字号、颜色、间距与宿主自带的统计胶囊完全一致：
 
@@ -134,3 +136,7 @@ node tests/probe-client-bundle.mjs <client.js 绝对路径> '@local/kimi-quota' 
 - `used_ratio` ∈ [0,1]，官方 UI 渲染为 `Math.round(clamp01(ratio)*100)%`，≥85% 标红、≥50% 标黄
 - 5 小时窗口 300 分钟；旧套餐另有 7 天窗口，新套餐可能只有 5 小时 + 月度总量（此时 `limit_7d` 缺失，本插件自动只显示 5h）
 - 聊天接口被限流时返回 429 `exceeded_current_quota_error`，响应头无 `x-ratelimit-*`，额度只能走 `/usages`
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — permissive MIT-style terms for everyone except Anthropic, PBC.

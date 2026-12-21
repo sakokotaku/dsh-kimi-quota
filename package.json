@@ -2,6 +2,7 @@
   "name": "@local/kimi-quota",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Shows the Kimi Code 5-hour and weekly quota in the composer status row.",
   "repository": {
     "type": "git",
